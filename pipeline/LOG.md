@@ -6,3 +6,4 @@
 2026-12-04 17:30 | Dikilitaş'ın Alt Kısmı Nerede? | v2ApWtRVqx8
 2026-12-05 17:30 | Yeni Cami'nin Bitmesi Neden 66 Yıl Sürdü? | Klni0bhGyR8
 2026-12-06 12:30 | Örme Sütun'un Altın Kaplamasını Kim Söktü? | CBtZqQBf2-o
+2026-12-06 17:30 | Ayasofya'nın Mermerine Bir Viking Adını Mı Kazıdı? | CDiDGg6ohLw
