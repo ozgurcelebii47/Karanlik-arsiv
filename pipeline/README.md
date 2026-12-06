@@ -1,0 +1,32 @@
+# Karanlık Arşiv — günlük Shorts hattı
+
+Kanal: Karanlık Arşiv (@karanlikarsivkanal, UCKvhOTzT4UC_lZyDl8Id3sg). Türkçe tarih/gizem Shorts. Bu klasör her gün 2 Short üretip yüklemek için gereken her şeyi içerir.
+Özgür'ün kalıcı talimatı (6 Aralık 2026): "Her gün 2 short oluştur ve Karanlık Arşiv'de paylaş." Yükleme ve zamanlama bu talimatla önceden onaylıdır.
+
+## Format (kanıtlanmış kurallar)
+- 28–33 sn, 1080x1920, 30 fps. Ses 0. saniyede başlar. İlk karede büyük altın başlık + beyaz alt soru (hook).
+- Döngü: son cümle ilk cümleye bağlanır ("Çünkü bu cami..." → "Bu cami..."); son kare ilk kareyle aynı çerçeve + hook.
+- Karanlık estetik: koyu zemin, altın #d8b46a, kırmızı #e0533d. Logo outrosu YOK.
+- Görseller yalnız LoC arşiv fotoğrafları (TOPICS.md) + kodla çizilen grafikler. Kesik baş/kan gibi şiddet görseli yok.
+- Rivayet olan kısım seslendirmede "rivayete göre / anlatılana göre" ile söylenir. Her sayı ve tarih web aramasıyla doğrulanır.
+
+## Bir video nasıl yapılır
+1. Konu: TOPICS.md "Aday konular"dan ya da yeni bir İstanbul/Osmanlı/Anadolu gizemi seç; "Yayınlanan" listesindekileri tekrarlama. WebSearch ile 2+ kaynaktan doğrula (TDV İslâm Ansiklopedisi tercih).
+2. Görsel: tile.loc.gov'dan indir, caption'ı oku, kenarı kırp → <proj>/film/tex/<ad>.jpg. Odak noktaları için ızgaralı kopya çıkarıp bak.
+3. Metin (~420–480 karakter, ~35 sn ham): Hook cümlesi + 1 tarih + çatışma + çözüm/gizem + "Peki ...? Çünkü <ilk cümlenin başı>...". Başa "[gizemli, alçak sesle]" etiketi. Sayılar yazıyla.
+4. Ses: ElevenLabs creative_generate_speech — voice_id J17lijyP1BHYcM7ld0Rg (Adam), model eleven_v4, generations_count 1, flow_id mDwrLY4McJSXkvRxF1kg. Önce account_get_usage: kalan karakter < 600 ise o videoyu yapma ve rapor et. Tamamlanınca creative_get_generations ile preview_url'i curl ile <proj>/voice.mp3'e indir.
+5. Kelime zamanları: ffmpeg ile 16 kHz mono wav → faster-whisper small (language tr, word_timestamps) → <proj>/words.json [[start,end,word],...].
+6. <proj>/fix.json: whisper hatalarını düzelt ({"merge":[[["yanlış","kelimeler"],["doğru","kelimeler"]],...]}); sonra `python3 pipeline/retime_gen.py <proj> 1.1` (süre 33 sn'yi geçerse tempo 1.12–1.15). Çıktı film/timeline.json ve v_fast.wav.
+7. Sahneler: examples/*/scenes.js'i kopyala ve yeni konuya uyarla (TIMES satırındaki T('kelime') adları timeline'daki kelimelerle birebir olmalı). Sonra `python3 pipeline/build.py <proj>`.
+8. Kontrol: `node /home/claude/ext/lemo-opuscar/core/render/still.mjs <proj>/film 0 5 10 15 20 25 <son> --out <proj>/st --size 1080x1920`, kareleri bir sayfada birleştirip Read ile bak (taşan yazı, boş sahne, yanlış odak). Düzelt.
+9. Ses miksi: mix_template.py'yi <proj>/mix.py'ye kopyala, `cuts`, `fx` ve `ding` satırlarını yeni kelimelere göre değiştir, `python3 mix.py` (cwd = proj).
+10. Video: `node /home/claude/ext/lemo-opuscar/core/render/video.mjs <proj>/film --fps 30 --workers 4 --size 1080x1920 --out <proj>/out/v.mp4`, sonra
+    `ffmpeg -i out/v.mp4 -i mix.wav -map 0:v -map 1:a -c:v libx264 -preset slow -crf 20 -pix_fmt yuv420p -c:a aac -b:a 192k -movflags +faststart -shortest <ad>.mp4` (< 90 MB).
+11. mp4'ü repo köküne koy, videolar dalına commit + push (yazar Claude, noreply@anthropic.com).
+
+## Yükleme (vidIQ, ücretsiz plan günde 3 YouTube yüklemesi)
+- vidiq_video_upload url = https://raw.githubusercontent.com/ozgurcelebii47/Karanlik-arsiv/videolar/<ad>.mp4
+- vidiq_social_post_draft_create: platformAccountId UCKvhOTzT4UC_lZyDl8Id3sg, title "<Merak sorusu>? #shorts" (≤ 70 karakter), privacyStatus public, publishAt <tarih>T12:30:00+03:00 veya T17:30:00+03:00, categoryId 27, 8 etiket, açıklama = 2–3 cümle özet + "Sence ...? Yorumlara yaz 👇" + Kaynak + "Görsel: <fotoğrafçı>, Library of Congress Prints & Photographs Division." + "Seslendirme: ElevenLabs" + hashtagler.
+- vidiq_social_post_publish (Özgür'ün kalıcı talimatıyla onaylı), sonra vidiq_social_post_status completed olana kadar kontrol.
+- Altyazı/duraklama gibi ücretli vidIQ "polish" önerilerini kullanma.
+- LOG.md'ye "tarih | saat | başlık | video ID" ekle, TOPICS.md "Yayınlanan" listesine konuyu ekle, push.
