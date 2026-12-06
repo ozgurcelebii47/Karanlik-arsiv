@@ -7,3 +7,5 @@
 2026-12-05 17:30 | Yeni Cami'nin Bitmesi Neden 66 Yıl Sürdü? | Klni0bhGyR8
 2026-12-06 12:30 | Örme Sütun'un Altın Kaplamasını Kim Söktü? | CBtZqQBf2-o
 2026-12-06 17:30 | Ayasofya'nın Mermerine Bir Viking Adını Mı Kazıdı? | CDiDGg6ohLw
+2026-12-07 12:30 | Alman Çeşmesi Neden İstanbul'da Yapılmadı? | Dz2ce3b0mtw
+2026-12-07 17:30 | Ayasofya'nın Kubbesi Neden Üç Kez Çöktü? | 6JSQ-OzfIZ8
