@@ -9,3 +9,5 @@
 2026-12-06 17:30 | Ayasofya'nın Mermerine Bir Viking Adını Mı Kazıdı? | CDiDGg6ohLw
 2026-12-07 12:30 | Alman Çeşmesi Neden İstanbul'da Yapılmadı? | Dz2ce3b0mtw
 2026-12-07 17:30 | Ayasofya'nın Kubbesi Neden Üç Kez Çöktü? | 6JSQ-OzfIZ8
+2026-12-08 12:30 | Beyazıt Kulesi Yangını Nasıl Haber Verirdi? | AzkCpXY5_kc
+2026-12-08 17:30 | Bir Hükümet Tek Öğleden Sonra Nasıl Devrildi? | utffzwrhIzg
