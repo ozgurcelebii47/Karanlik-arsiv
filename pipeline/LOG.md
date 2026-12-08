@@ -11,3 +11,5 @@
 2026-12-07 17:30 | Ayasofya'nın Kubbesi Neden Üç Kez Çöktü? | 6JSQ-OzfIZ8
 2026-12-08 12:30 | Beyazıt Kulesi Yangını Nasıl Haber Verirdi? | AzkCpXY5_kc
 2026-12-08 17:30 | Bir Hükümet Tek Öğleden Sonra Nasıl Devrildi? | utffzwrhIzg
+2026-12-09 12:30 | Tophane Çeşmesi'nin Çatısı Neden 119 Yıl Yoktu? | Qx4Cx6afejk
+2026-12-09 17:30 | Süleymaniye'nin Minareleri Neden Dört? | xfC6S0bZCss
