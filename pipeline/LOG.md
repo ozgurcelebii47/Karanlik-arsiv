@@ -17,3 +17,5 @@
 2026-12-10 17:30 | Dolmabahçe Sarayı Denizin Üstünde mi? | ZYbP8SIi1Fg
 2026-12-11 12:30 | Bu Cami Neden Dükkânların Üstünde? | 5Gt9260Mals
 2026-12-11 17:30 | Topkapı'nın Kapısındaki Köşk Nereye Gitti? | y4JxfU1V6vo
+2026-12-12 12:30 | Ayasofya'nın Minareleri Neden Birbirine Benzemiyor? | 8k_trSXdcaE
+2026-12-12 17:30 | Mavi Cami'nin Asıl Adı Ne? | JdVEfRN077A
