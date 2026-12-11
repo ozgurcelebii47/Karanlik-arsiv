@@ -15,6 +15,14 @@ Kanal: Karanlık Arşiv (@karanlikarsivkanal, UCKvhOTzT4UC_lZyDl8Id3sg). Türkç
 2. Görsel: tile.loc.gov'dan indir, caption'ı oku, kenarı kırp → <proj>/film/tex/<ad>.jpg. Odak noktaları için ızgaralı kopya çıkarıp bak.
 3. Metin (~420–480 karakter, ~35 sn ham): Hook cümlesi + 1 tarih + çatışma + çözüm/gizem + "Peki ...? Çünkü <ilk cümlenin başı>...". Başa "[gizemli, alçak sesle]" etiketi. Sayılar yazıyla.
 4. Ses: ElevenLabs creative_generate_speech — voice_id J17lijyP1BHYcM7ld0Rg (Adam), model eleven_v4, generations_count 1, flow_id mDwrLY4McJSXkvRxF1kg. Önce account_get_usage: kalan karakter < 600 ise o videoyu yapma ve rapor et. Tamamlanınca creative_get_generations ile preview_url'i curl ile <proj>/voice.mp3'e indir.
+   **Piper yedeği (Özgür'ün kararı, 11 Aralık 2026):** ElevenLabs'ta kalan karakter < 600 ise videoyu ATLAMA; Piper ile seslendir (ücretsiz, yerel). Ses: tr_TR-dfki-medium (setup.sh indirir, /home/claude/ext/piper/tr.onnx).
+   - Metne köşeli parantezli ton etiketi koyma. Sayılar yazıyla. Piper'ın zorlandığı kelimelerden kaçın (ör. "Bâb-ı Hümâyun'u", "miraslar" yanlış okundu): whisper çıktısında yanlış duyulan kelime varsa metni sadeleştirip yeniden üret.
+   - `piper -m /home/claude/ext/piper/tr.onnx --length-scale 1.08 --sentence-silence 0.35 -f raw.wav < script.txt`
+   - `ffmpeg -i raw.wav -af "asetrate=22050*0.94,aresample=22050,atempo=1.0638,equalizer=f=150:t=q:w=1:g=3,acompressor=threshold=-20dB:ratio=3" -b:a 192k voice.mp3`
+   - retime_gen.py tempoyu 1.0 ile başlat (Piper zaten hızlı). Açıklamada "Seslendirme: Piper (yapay ses)" yaz.
+   - ElevenLabs kotası yenilenince (her ayın sonu, ör. 30 Aralık 17:20) yeniden ElevenLabs'a dön.
+   - faster-whisper'a dosya yolu değil numpy dizi ver (soundfile ile oku); yoksa av sürüm hatası verir.
+
 5. Kelime zamanları: ffmpeg ile 16 kHz mono wav → faster-whisper small (language tr, word_timestamps) → <proj>/words.json [[start,end,word],...].
 6. <proj>/fix.json: whisper hatalarını düzelt ({"merge":[[["yanlış","kelimeler"],["doğru","kelimeler"]],...]}); sonra `python3 pipeline/retime_gen.py <proj> 1.1` (süre 33 sn'yi geçerse tempo 1.12–1.15). Çıktı film/timeline.json ve v_fast.wav.
 7. Sahneler: examples/*/scenes.js'i kopyala ve yeni konuya uyarla (TIMES satırındaki T('kelime') adları timeline'daki kelimelerle birebir olmalı). Sonra `python3 pipeline/build.py <proj>`.
@@ -26,7 +34,7 @@ Kanal: Karanlık Arşiv (@karanlikarsivkanal, UCKvhOTzT4UC_lZyDl8Id3sg). Türkç
 
 ## Yükleme (vidIQ, ücretsiz plan günde 3 YouTube yüklemesi)
 - vidiq_video_upload url = https://raw.githubusercontent.com/ozgurcelebii47/Karanlik-arsiv/videolar/<ad>.mp4
-- vidiq_social_post_draft_create: platformAccountId UCKvhOTzT4UC_lZyDl8Id3sg, title "<Merak sorusu>? #shorts" (≤ 70 karakter), privacyStatus public, publishAt <tarih>T12:30:00+03:00 veya T17:30:00+03:00, categoryId 27, 8 etiket, açıklama = 2–3 cümle özet + "Sence ...? Yorumlara yaz 👇" + Kaynak + "Görsel: <fotoğrafçı>, Library of Congress Prints & Photographs Division." + "Seslendirme: ElevenLabs" + hashtagler.
+- vidiq_social_post_draft_create: platformAccountId UCKvhOTzT4UC_lZyDl8Id3sg, title "<Merak sorusu>? #shorts" (≤ 70 karakter), privacyStatus public, publishAt <tarih>T12:30:00+03:00 veya T17:30:00+03:00, categoryId 27, 8 etiket, açıklama = 2–3 cümle özet + "Sence ...? Yorumlara yaz 👇" + Kaynak + "Görsel: <fotoğrafçı>, Library of Congress Prints & Photographs Division." + "Seslendirme: ElevenLabs" (Piper ise "Seslendirme: Piper (yapay ses)") + hashtagler.
 - vidiq_social_post_publish (Özgür'ün kalıcı talimatıyla onaylı), sonra vidiq_social_post_status completed olana kadar kontrol.
 - Altyazı/duraklama gibi ücretli vidIQ "polish" önerilerini kullanma.
 - LOG.md'ye "tarih | saat | başlık | video ID" ekle, TOPICS.md "Yayınlanan" listesine konuyu ekle, push.
