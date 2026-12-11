@@ -16,3 +16,4 @@
 2026-12-10 12:30 | Nusretiye Camii Hangi Zaferin Adını Taşıyor? | KTTsQ5lXPnE
 2026-12-10 17:30 | Dolmabahçe Sarayı Denizin Üstünde mi? | ZYbP8SIi1Fg
 2026-12-11 12:30 | Bu Cami Neden Dükkânların Üstünde? | 5Gt9260Mals
+2026-12-11 17:30 | Topkapı'nın Kapısındaki Köşk Nereye Gitti? | y4JxfU1V6vo
