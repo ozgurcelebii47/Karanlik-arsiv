@@ -19,3 +19,5 @@
 2026-12-11 17:30 | Topkapı'nın Kapısındaki Köşk Nereye Gitti? | y4JxfU1V6vo
 2026-12-12 12:30 | Ayasofya'nın Minareleri Neden Birbirine Benzemiyor? | 8k_trSXdcaE
 2026-12-12 17:30 | Mavi Cami'nin Asıl Adı Ne? | JdVEfRN077A
+2026-12-13 12:30 | Bu Kale Sadece 4 Ayda Nasıl Yükseldi? | Ct_wMXq2VfE
+2026-12-13 17:30 | Leonardo da Vinci Haliç'e Köprü mü Çizdi? | U9VSJCSicEs
