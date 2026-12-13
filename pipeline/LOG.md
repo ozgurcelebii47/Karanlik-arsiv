@@ -21,3 +21,5 @@
 2026-12-12 17:30 | Mavi Cami'nin Asıl Adı Ne? | JdVEfRN077A
 2026-12-13 12:30 | Bu Kale Sadece 4 Ayda Nasıl Yükseldi? | Ct_wMXq2VfE
 2026-12-13 17:30 | Leonardo da Vinci Haliç'e Köprü mü Çizdi? | U9VSJCSicEs
+2026-12-14 12:30 | Galata Köprüsü Aslında Kaçıncı Köprü? | _DRATczJLAs
+2026-12-14 17:30 | Bu Kale Neden Elçilerin Zindanı Oldu? | KU1V-11VD7A
