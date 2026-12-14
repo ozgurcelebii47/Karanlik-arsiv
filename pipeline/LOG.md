@@ -23,3 +23,5 @@
 2026-12-13 17:30 | Leonardo da Vinci Haliç'e Köprü mü Çizdi? | U9VSJCSicEs
 2026-12-14 12:30 | Galata Köprüsü Aslında Kaçıncı Köprü? | _DRATczJLAs
 2026-12-14 17:30 | Bu Kale Neden Elçilerin Zindanı Oldu? | KU1V-11VD7A
+2026-12-15 12:30 | Kapalıçarşı Neden Bir Cami İçin Kuruldu? | 9mbXJCyQZek
+2026-12-15 17:30 | Bu Kale İstanbul'un Fethinden Önce mi Yapıldı? | bqxZuUOHrd4
