@@ -25,3 +25,5 @@
 2026-12-14 17:30 | Bu Kale Neden Elçilerin Zindanı Oldu? | KU1V-11VD7A
 2026-12-15 12:30 | Kapalıçarşı Neden Bir Cami İçin Kuruldu? | 9mbXJCyQZek
 2026-12-15 17:30 | Bu Kale İstanbul'un Fethinden Önce mi Yapıldı? | bqxZuUOHrd4
+2026-12-16 12:30 | Bu Kilise Neden Hiç Camiye Çevrilmedi? | LkPo_XeSObQ
+2026-12-16 17:30 | Bozdoğan Kemeri'nin Taşları Nereden Söküldü? | O9rl2B-9KZg
