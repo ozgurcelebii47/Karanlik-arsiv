@@ -27,3 +27,5 @@
 2026-12-15 17:30 | Bu Kale İstanbul'un Fethinden Önce mi Yapıldı? | bqxZuUOHrd4
 2026-12-16 12:30 | Bu Kilise Neden Hiç Camiye Çevrilmedi? | LkPo_XeSObQ
 2026-12-16 17:30 | Bozdoğan Kemeri'nin Taşları Nereden Söküldü? | O9rl2B-9KZg
+2026-12-17 12:30 | Padişahın Hesabını Tek Bir Kelime mi Kurtardı? | DUreqxGR5gw
+2026-12-17 17:30 | Bu Yazlık Sarayda Hangi Padişah Tutuklu Yaşadı? | GSsD-XdBMrY
