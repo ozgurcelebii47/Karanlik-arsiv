@@ -29,3 +29,5 @@
 2026-12-16 17:30 | Bozdoğan Kemeri'nin Taşları Nereden Söküldü? | O9rl2B-9KZg
 2026-12-17 12:30 | Padişahın Hesabını Tek Bir Kelime mi Kurtardı? | DUreqxGR5gw
 2026-12-17 17:30 | Bu Yazlık Sarayda Hangi Padişah Tutuklu Yaşadı? | GSsD-XdBMrY
+2026-12-18 12:30 | Bir Sohbet Padişahın Hayatını Nasıl Kurtardı? | ydaFYzVWBQw
+2026-12-18 17:30 | İstanbul Açık Unutulan Bir Kapıdan mı Düştü? | YJ_UyImdF0M
