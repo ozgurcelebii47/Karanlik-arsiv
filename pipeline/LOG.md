@@ -31,3 +31,5 @@
 2026-12-17 17:30 | Bu Yazlık Sarayda Hangi Padişah Tutuklu Yaşadı? | GSsD-XdBMrY
 2026-12-18 12:30 | Bir Sohbet Padişahın Hayatını Nasıl Kurtardı? | ydaFYzVWBQw
 2026-12-18 17:30 | İstanbul Açık Unutulan Bir Kapıdan mı Düştü? | YJ_UyImdF0M
+2026-12-19 12:30 | Bu Osmanlı Kışlasında Hangi İngiliz Hemşire Yaşadı? | Mw41Ef5t5-I
+2026-12-19 17:30 | Bu Padişahı Bir Söylenti mi Öldürdü? | 902jFwAWV5c
