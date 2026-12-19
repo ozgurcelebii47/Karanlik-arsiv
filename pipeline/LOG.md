@@ -33,3 +33,5 @@
 2026-12-18 17:30 | İstanbul Açık Unutulan Bir Kapıdan mı Düştü? | YJ_UyImdF0M
 2026-12-19 12:30 | Bu Osmanlı Kışlasında Hangi İngiliz Hemşire Yaşadı? | Mw41Ef5t5-I
 2026-12-19 17:30 | Bu Padişahı Bir Söylenti mi Öldürdü? | 902jFwAWV5c
+2026-12-20 12:30 | Bu Saray Neden Sadece 5 Saatte Kül Oldu? | 4N6F2Jq3SrQ
+2026-12-20 17:30 | Eyüp Sultan'ın Mezarını Kim Buldu? | NKzcEXt2RHE
