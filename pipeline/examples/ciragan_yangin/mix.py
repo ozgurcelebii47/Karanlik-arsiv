@@ -15,7 +15,7 @@ def hit(at,db,f=55):
 def ding(at,db,f):
     o=np.zeros(n);L=int(1.2*SR);tt=np.arange(L)/SR;x=np.sin(2*np.pi*f*tt)*np.exp(-tt*5)+.3*np.sin(2*np.pi*2.76*f*tt)*np.exp(-tt*9)
     i=int(at*SR);o[i:i+L]+=x[:n-i]*10**(db/20);return o
-fx=sum(sweep(c-.45,.7,-30) for c in cuts)+hit(0.0,-18)+hit(T('kapalı'),-16,41)+hit(T('yangın'),-15,45)+hit(T('yandı'),-16,48)+hit(T('hızlı'),-17,45)
+fx=hit(0.0,-18)+hit(T('kapalı'),-16,41)+hit(T('yangın'),-15,45)+hit(T('yandı'),-16,48)+hit(T('hızlı'),-17,45)
 fx+=ding(T('Çırağan'),-27,523)+ding(T('1871'),-27,587)+ding(T('28'),-26,659)+ding(T('duvarlar'),-27,494)
 venv=np.convolve(np.abs(voice),np.ones(int(.12*SR))/int(.12*SR),'same');duck=1-.4*np.clip(venv*12,0,1)
 mix=voice+room+fx+drone*duck

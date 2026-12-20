@@ -17,7 +17,7 @@ Kanal: Karanlık Arşiv (@karanlikarsivkanal, UCKvhOTzT4UC_lZyDl8Id3sg). Türkç
 4. Ses: ElevenLabs creative_generate_speech — voice_id J17lijyP1BHYcM7ld0Rg (Adam), model eleven_v4, generations_count 1, flow_id mDwrLY4McJSXkvRxF1kg. Önce account_get_usage: kalan karakter < 600 ise o videoyu yapma ve rapor et. Tamamlanınca creative_get_generations ile preview_url'i curl ile <proj>/voice.mp3'e indir.
    **Piper yedeği (Özgür'ün kararı, 11 Aralık 2026):** ElevenLabs'ta kalan karakter < 600 ise videoyu ATLAMA; Piper ile seslendir (ücretsiz, yerel). Ses: tr_TR-dfki-medium (setup.sh indirir, /home/claude/ext/piper/tr.onnx).
    - Metne köşeli parantezli ton etiketi koyma. Sayılar yazıyla. Piper'ın zorlandığı kelimelerden kaçın (ör. "Bâb-ı Hümâyun'u", "miraslar" yanlış okundu): whisper çıktısında yanlış duyulan kelime varsa metni sadeleştirip yeniden üret.
-   - `piper -m /home/claude/ext/piper/tr.onnx --length-scale 1.08 --sentence-silence 0.35 -f raw.wav < script.txt`
+   - `piper -m /home/claude/ext/piper/tr.onnx --length-scale 1.18 --sentence-silence 0.4 -f raw.wav < script.txt` (Özgür 20 Aralık: Piper sesi kötü/hızlı geldi → daha yavaş ve sakin; metni ~400–430 karaktere kısalt ki 33 sn'yi geçmesin)
    - `ffmpeg -i raw.wav -af "asetrate=22050*0.94,aresample=22050,atempo=1.0638,equalizer=f=150:t=q:w=1:g=3,acompressor=threshold=-20dB:ratio=3" -b:a 192k voice.mp3`
    - retime_gen.py tempoyu 1.0 ile başlat (Piper zaten hızlı). Açıklamada "Seslendirme: Piper (yapay ses)" yaz.
    - ElevenLabs kotası yenilenince (her ayın sonu, ör. 30 Aralık 17:20) yeniden ElevenLabs'a dön.
@@ -27,7 +27,7 @@ Kanal: Karanlık Arşiv (@karanlikarsivkanal, UCKvhOTzT4UC_lZyDl8Id3sg). Türkç
 6. <proj>/fix.json: whisper hatalarını düzelt ({"merge":[[["yanlış","kelimeler"],["doğru","kelimeler"]],...]}); sonra `python3 pipeline/retime_gen.py <proj> 1.1` (süre 33 sn'yi geçerse tempo 1.12–1.15). Çıktı film/timeline.json ve v_fast.wav.
 7. Sahneler: examples/*/scenes.js'i kopyala ve yeni konuya uyarla (TIMES satırındaki T('kelime') adları timeline'daki kelimelerle birebir olmalı). Sonra `python3 pipeline/build.py <proj>`.
 8. Kontrol: `node /home/claude/ext/lemo-opuscar/core/render/still.mjs <proj>/film 0 5 10 15 20 25 <son> --out <proj>/st --size 1080x1920`, kareleri bir sayfada birleştirip Read ile bak (taşan yazı, boş sahne, yanlış odak). Düzelt.
-9. Ses miksi: mix_template.py'yi <proj>/mix.py'ye kopyala, `cuts`, `fx` ve `ding` satırlarını yeni kelimelere göre değiştir, `python3 mix.py` (cwd = proj).
+9. Ses miksi: mix_template.py'yi <proj>/mix.py'ye kopyala, `fx` ve `ding` satırlarını yeni kelimelere göre değiştir. Geçişlerde "hışş" (sweep) sesi KULLANMA (Özgür 20 Aralık); `cuts` artık miksde kullanılmıyor, `python3 mix.py` (cwd = proj).
 10. Video: `node /home/claude/ext/lemo-opuscar/core/render/video.mjs <proj>/film --fps 30 --workers 4 --size 1080x1920 --out <proj>/out/v.mp4`, sonra
     `ffmpeg -i out/v.mp4 -i mix.wav -map 0:v -map 1:a -c:v libx264 -preset slow -crf 20 -pix_fmt yuv420p -c:a aac -b:a 192k -movflags +faststart -shortest <ad>.mp4` (< 90 MB).
 11. mp4'ü repo köküne koy, videolar dalına commit + push (yazar Claude, noreply@anthropic.com).
