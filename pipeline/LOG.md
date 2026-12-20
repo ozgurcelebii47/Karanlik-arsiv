@@ -35,3 +35,5 @@
 2026-12-19 17:30 | Bu Padişahı Bir Söylenti mi Öldürdü? | 902jFwAWV5c
 2026-12-20 12:30 | Bu Saray Neden Sadece 5 Saatte Kül Oldu? | K3I_2AU9XJE
 2026-12-20 17:30 | Eyüp Sultan'ın Mezarını Kim Buldu? | FA0-se4P-Rg
+2026-12-21 12:30 | Fatih'in İlk Sarayı Nereye Kayboldu? | OIr5MmrgmNE
+2026-12-21 17:30 | Bu Meydanda Bir Günde 30 Bin Kişi mi Öldü? | Yp3hiXbpgH8
