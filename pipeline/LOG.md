@@ -37,3 +37,5 @@
 2026-12-20 17:30 | Eyüp Sultan'ın Mezarını Kim Buldu? | FA0-se4P-Rg
 2026-12-21 12:30 | Fatih'in İlk Sarayı Nereye Kayboldu? | OIr5MmrgmNE
 2026-12-21 17:30 | Bu Meydanda Bir Günde 30 Bin Kişi mi Öldü? | Yp3hiXbpgH8
+2026-12-22 12:30 | Mimar Sinan Mihrimah Sultan'a Âşık mıydı? | BsMDb78cOB0
+2026-12-22 17:30 | Kariye'nin Resimleri Neden Boyanın Altında Kaldı? | UxfOLxFHMIQ
