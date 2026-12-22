@@ -39,3 +39,5 @@
 2026-12-21 17:30 | Bu Meydanda Bir Günde 30 Bin Kişi mi Öldü? | Yp3hiXbpgH8
 2026-12-22 12:30 | Mimar Sinan Mihrimah Sultan'a Âşık mıydı? | BsMDb78cOB0
 2026-12-22 17:30 | Kariye'nin Resimleri Neden Boyanın Altında Kaldı? | UxfOLxFHMIQ
+2026-12-23 12:30 | Sultan Abdülaziz İntihar mı Etti, Öldürüldü mü? | DdW249D1ujg
+2026-12-23 17:30 | Bu Türbede Neden 19 Şehzade Yatıyor? | f6EDDo_VVEg
