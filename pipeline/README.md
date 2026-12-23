@@ -11,7 +11,26 @@ Kanal: Karanlık Arşiv (@karanlikarsivkanal, UCKvhOTzT4UC_lZyDl8Id3sg). Türkç
 - Görseller yalnız LoC arşiv fotoğrafları (TOPICS.md) + kodla çizilen grafikler. Kesik baş/kan gibi şiddet görseli yok.
 - Rivayet olan kısım seslendirmede "rivayete göre / anlatılana göre" ile söylenir. Her sayı ve tarih web aramasıyla doğrulanır.
 
-## Bir video nasıl yapılır
+## İki tarz (Özgür, 23 Aralık 2026: bir haftalık deneme)
+Her gün 1 ESKİ tarz (12:30, aşağıdaki LoC fotoğraflı hat) + 1 YENİ tarz (17:30, çizimli). LOG.md'de yeni tarzın başlığının sonuna "(yeni tarz)" yaz. Karşılaştırma bozulmasın diye eski tarzın görünümünü değiştirme. Son deneme slotu 31 Aralık 17:30; sonrasında Özgür karar verene kadar aynı düzen sürer.
+
+### YENİ tarz tarifi — örnek: pipeline/examples/genc_osman_yeni_tarz/ (film.js, fix.json, mix.py, script.txt, tex/)
+Neden: 1 Aralık'ta tam ekran renkli görselden siyah-beyaz bina fotoğrafına geçince ortanca izlenme 1.480 → ~1.000, "kaydırmayıp izleyen" %44 → %31 oldu. Genç Osman'ın eski videosunda izleyicinin yarısı 4–9. saniyede, donuk/boş ekranda gitti.
+1. Konu: tanınmış kişi + tek olay; "sonra ne oldu?" diye ilerleyen ve finalde ters köşesi olan hikâye. Bilgiler TDV'den doğrulanır.
+2. Metin ~430–500 karakter, video 30–38 sn. İlk cümle doğrudan olay. Son cümle iki seçenekli soru + "Yorumlara yaz." Döngü cümlesi YOK.
+3. Ses: ElevenLabs, yukarıdaki ayarlarla (~250 kredi). Kelime zamanı: whisper → fix.json → `retime_gen.py <proj> 1.1`.
+4. Çizim: creative_generate_image, model gpt-image-2.5-sunburst, model_parameters {"quality":"medium","aspect_ratio":"9:16","background":"opaque"} (kesme karakter için "2:3" + "transparent"). flow_id CpUR2uUkkjeW9pp4BkRq.
+   - Üslup cümlesi (her istemde aynen): "layered cut-paper theatre illustration, bold simplified shapes, visible paper grain, thick dark outlines, warm torchlight with deep shadows, palette of crimson, antique gold, bone white, ink black and deep teal; original character design; bottom quarter dark and simple; no text, no blood".
+   - BÜTÇE: video başına ses dahil en çok 1.000 kredi. Referanssız çizim ~40, connect_from ile referanslı çizim ~153 kredi (23 Aralık, yarı fiyat hakkı varken; hak bitince artabilir). Önce ana karakteri referanssız çiz, sonra en çok 3 referanslı ve toplam en çok 8 yeni çizim. Toplu göndermeden önce estimate_only ile fiyatı ve account_get_usage ile kalanı kontrol et; bütçe aşılacaksa çizim sayısını azalt.
+   - Hazır set (tekrar kullan, ücretsiz): tex/ içinde jan (yeniçeri), davud (sadrazam; yalnız Davud Paşa ya da siluet), throne (taht odası), revolt (isyan), whisper (fısıldaşanlar), army (ordu), tower (Yedikule), cell (zindan), osman* sahneleri yalnız Genç Osman için.
+   - Gerçek kişilerin tasviri temsilîdir. Peygamber, sahabe ve dinî şahsiyetlerin yüzü çizilmez. Kan, idam anı, işkence gösterilmez (boş zindan, gölge, sarık gibi ima).
+   - Her çizime Read ile bak: yanlış kıyafet, bozuk el/yüz, yazı varsa kullanma.
+5. Kurgu: film.js'i <proj>/film/film.js'e kopyala; index.html ve fonts/ pipeline'dan (build.py KULLANMA). Resim listesi, k zamanları ve S sahneleri yeni konuya göre yazılır. Kurallar: ekran en geç 2,5 sn'de bir değişir (yeni resim ya da aynı resme yakın plan); ilk karede YÜZ + büyük kelime/sayı + kısa soru; hiçbir an boş ekran yok; kesme karakterlerin alt kenarı ekranın altında kalır (Y ≥ 1930); yazılar y 150–1450 arasında.
+6. Kontrol, miks, render, yükleme eski hatla aynı (still.mjs → mix.py → video.mjs → ffmpeg). "Hışş" sesi yok.
+7. Açıklama: "Görseller: Yapay zekâ ile üretilmiş temsilî çizimler." + "Seslendirme: ElevenLabs".
+8. Yeni tarz yapılamazsa (kredi 1.000'in altında, çizim hatası) o slotu eski tarzla doldur ve özetle bildir. Yeni kullanılabilir çizimleri örnek klasörüne koy ve hazır sete ekle.
+
+## Bir video nasıl yapılır (ESKİ tarz)
 1. Konu: **Yalnız tanınmış bir isim/yer + ölüm, sır, efsane ya da skandal** (Özgür 23 Aralık). Mimari/bina ayrıntısı, çeşme yazısı, ad kökeni gibi konular YAPILMAZ. Kanıt (25 Kas–22 Ara, YouTube Analytics): en iyiler Yılanlı Sütun başları 2.080, Fatih zehirlendi mi 2.016, 6 minare 1.721, Kız Kulesi 1.641; en kötüler ebced/tek kelime 93, Beylerbeyi'nde Abdülhamid 8, Fatih Camii 180, Beyazıt Kulesi 442. Videoların çoğu ~1.000'de takılıyor, izleyicilerin ~2/3'ü ilk saniyelerde kaydırıyor. TOPICS.md "Aday konular"dan ya da yeni bir Osmanlı/İstanbul/Anadolu gizemi seç; "Yayınlanan" listesindekileri tekrarlama. WebSearch ile 2+ kaynaktan doğrula (TDV İslâm Ansiklopedisi tercih).
 2. Görsel: tile.loc.gov'dan indir, caption'ı oku, kenarı kırp → <proj>/film/tex/<ad>.jpg. Odak noktaları için ızgaralı kopya çıkarıp bak.
 3. Metin (**~300–360 karakter** ElevenLabs, ~280–320 Piper; hedef 20–25 sn): Şok hook cümlesi + 1 tarih + çatışma + çözüm/gizem + "Peki ...? Çünkü <ilk cümlenin başı>...". Başa "[gizemli, alçak sesle]" etiketi. Sayılar yazıyla.
