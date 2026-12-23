@@ -41,4 +41,6 @@
 2026-12-22 17:30 | Kariye'nin Resimleri Neden Boyanın Altında Kaldı? | UxfOLxFHMIQ
 2026-12-23 12:30 | Sultan Abdülaziz İntihar mı Etti, Öldürüldü mü? | DdW249D1ujg
 2026-12-23 17:30 | Bu Türbede Neden 19 Şehzade Yatıyor? | f6EDDo_VVEg
+2026-12-24 12:30 | Osmanlı'nın En Güçlü Kadınını Kim Öldürttü? | 2cUYviNzs9c
 2026-12-24 17:30 | 17 Yaşındaki Padişahı Kendi Askerleri Neden Yakaladı? (yeni tarz) | uP_HTHPk03E
+2026-12-25 12:30 | Kanuni En Yakın Dostunu Neden İftarda Boğdurdu? | 6ZId7LcqVDw
