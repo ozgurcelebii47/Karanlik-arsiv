@@ -44,3 +44,5 @@
 2026-12-24 12:30 | Osmanlı'nın En Güçlü Kadınını Kim Öldürttü? | 2cUYviNzs9c
 2026-12-24 17:30 | 17 Yaşındaki Padişahı Kendi Askerleri Neden Yakaladı? (yeni tarz) | uP_HTHPk03E
 2026-12-25 12:30 | Kanuni En Yakın Dostunu Neden İftarda Boğdurdu? | 6ZId7LcqVDw
+2026-12-25 17:30 | Kurtarıcı Ordu Geldiğinde Padişah Neden Çoktan Ölmüştü? (yeni tarz) | oNewrDL3YOM
+2026-12-26 12:30 | Bir Hamam Tellağı Padişahı Nasıl Tahttan İndirdi? | sUin7iHYslc
