@@ -46,3 +46,5 @@
 2026-12-25 12:30 | Kanuni En Yakın Dostunu Neden İftarda Boğdurdu? | 6ZId7LcqVDw
 2026-12-25 17:30 | Kurtarıcı Ordu Geldiğinde Padişah Neden Çoktan Ölmüştü? (yeni tarz) | oNewrDL3YOM
 2026-12-26 12:30 | Bir Hamam Tellağı Padişahı Nasıl Tahttan İndirdi? | sUin7iHYslc
+2026-12-26 17:30 | Kanuni'nin Oğlu Babasının Çadırından Neden Çıkamadı? (yeni tarz) | HF8vTKt4Loc
+2026-12-27 12:30 | Tahttan İnen Padişah Neden 10 Gün Sonra Boğuldu? | bpPSs9Uh73k
