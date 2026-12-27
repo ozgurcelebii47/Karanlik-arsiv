@@ -50,3 +50,5 @@
 2026-12-27 12:30 | Tahttan İnen Padişah Neden 10 Gün Sonra Boğuldu? | bpPSs9Uh73k
 2026-12-27 17:30 | Viyana'daki Kafatası Gerçekten Kara Mustafa Paşa'nın mı? (yeni tarz) | W90aMiiAnX8
 2026-12-28 12:30 | Şehzadenin Cesedi Neden 4 Yıl Memleketine Dönemedi? | i2efWk8iomg
+2026-12-28 17:30 | Yıldırım Bayezid Timur'un Demir Kafesinde mi Öldü? (yeni tarz) | kt7BJoTaYGU
+2026-12-29 12:30 | Bir Bit Rüstem Paşa'yı Padişahın Damadı mı Yaptı? | 3dz9bonOe6k
