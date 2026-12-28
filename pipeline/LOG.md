@@ -52,3 +52,5 @@
 2026-12-28 12:30 | Şehzadenin Cesedi Neden 4 Yıl Memleketine Dönemedi? | i2efWk8iomg
 2026-12-28 17:30 | Yıldırım Bayezid Timur'un Demir Kafesinde mi Öldü? (yeni tarz) | kt7BJoTaYGU
 2026-12-29 12:30 | Bir Bit Rüstem Paşa'yı Padişahın Damadı mı Yaptı? | 3dz9bonOe6k
+2026-12-29 17:30 | Kanuni'nin Oğlu Neden Düşmanına Satıldı? (yeni tarz) | -IAHeE0AKd4
+2026-12-30 12:30 | Son Bizans İmparatorunun Mezarı Neden Bulunamadı? | s54j8ffpiNM
