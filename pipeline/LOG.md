@@ -54,3 +54,5 @@
 2026-12-29 12:30 | Bir Bit Rüstem Paşa'yı Padişahın Damadı mı Yaptı? | 3dz9bonOe6k
 2026-12-29 17:30 | Kanuni'nin Oğlu Neden Düşmanına Satıldı? (yeni tarz) | -IAHeE0AKd4
 2026-12-30 12:30 | Son Bizans İmparatorunun Mezarı Neden Bulunamadı? | s54j8ffpiNM
+2026-12-30 17:30 | Üç Padişahın Sadrazamını Bir Dilekçe mi Öldürdü? (yeni tarz) | t-4hoAri-8A
+2026-12-31 12:30 | İstanbul'u Yağmalayan Adam Ayasofya'da mı Yatıyor? | nKhZ1Ld8ELM
