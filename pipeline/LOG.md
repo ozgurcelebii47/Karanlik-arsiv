@@ -56,3 +56,5 @@
 2026-12-30 12:30 | Son Bizans İmparatorunun Mezarı Neden Bulunamadı? | s54j8ffpiNM
 2026-12-30 17:30 | Üç Padişahın Sadrazamını Bir Dilekçe mi Öldürdü? (yeni tarz) | t-4hoAri-8A
 2026-12-31 12:30 | İstanbul'u Yağmalayan Adam Ayasofya'da mı Yatıyor? | nKhZ1Ld8ELM
+2026-12-31 17:30 | Padişahın Son Emri Neden Hiç Uygulanmadı? (yeni tarz) | C8eExDN2yAw
+2027-01-01 12:30 | Padişahın Cesedi Neden 12 Gün Buzlukta Saklandı? | 4olbzap6Jqg
