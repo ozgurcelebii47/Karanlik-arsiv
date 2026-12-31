@@ -58,3 +58,5 @@
 2026-12-31 12:30 | İstanbul'u Yağmalayan Adam Ayasofya'da mı Yatıyor? | nKhZ1Ld8ELM
 2026-12-31 17:30 | Padişahın Son Emri Neden Hiç Uygulanmadı? (yeni tarz) | C8eExDN2yAw
 2027-01-01 12:30 | Padişahın Cesedi Neden 12 Gün Buzlukta Saklandı? | 4olbzap6Jqg
+2027-01-01 17:30 | Sadrazam Neden Kendini Cephanelikle Havaya Uçurdu? (yeni tarz) | 0r-EslVkya0
+2027-01-02 12:30 | Mimar Sinan'ın Kafatası Neden Kayboldu? | s7kSvhs91j4
