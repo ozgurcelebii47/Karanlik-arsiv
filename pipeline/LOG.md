@@ -60,3 +60,5 @@
 2027-01-01 12:30 | Padişahın Cesedi Neden 12 Gün Buzlukta Saklandı? | 4olbzap6Jqg
 2027-01-01 17:30 | Sadrazam Neden Kendini Cephanelikle Havaya Uçurdu? (yeni tarz) | 0r-EslVkya0
 2027-01-02 12:30 | Mimar Sinan'ın Kafatası Neden Kayboldu? | s7kSvhs91j4
+2027-01-02 17:30 | Ünlü Haritacı Piri Reis Neden Öldürüldü? (yeni tarz) | IYG1qjqNAJw
+2027-01-03 12:30 | Kanuni'nin Oğlu Manisa'da Neden Aniden Öldü? | 8NeLdY0kIdc
