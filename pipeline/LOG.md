@@ -62,3 +62,5 @@
 2027-01-02 12:30 | Mimar Sinan'ın Kafatası Neden Kayboldu? | s7kSvhs91j4
 2027-01-02 17:30 | Ünlü Haritacı Piri Reis Neden Öldürüldü? (yeni tarz) | IYG1qjqNAJw
 2027-01-03 12:30 | Kanuni'nin Oğlu Manisa'da Neden Aniden Öldü? | 8NeLdY0kIdc
+2027-01-03 17:30 | Kardeşini Öldürtmek İsteyen Padişahın Sonu Ne Oldu? (yeni tarz) | I1wUBJpnlFQ
+2027-01-04 12:30 | Padişahın Ölümü Neden 2 Gün Gizlendi? | B-upZCt68PU
